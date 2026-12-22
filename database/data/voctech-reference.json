@@ -1,0 +1,2144 @@
+{
+  "company": "Cebu Technical Vocational Training and Assessment Academy, Inc.",
+  "accounts": [
+    {
+      "code": "1110",
+      "title": "Cash on Hand",
+      "cls": "Asset",
+      "section": "Cash and Cash Equivalents",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "1120",
+      "title": "Petty Cash Fund",
+      "cls": "Asset",
+      "section": "Cash and Cash Equivalents",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "1130",
+      "title": "Revolving Fund",
+      "cls": "Asset",
+      "section": "Cash and Cash Equivalents",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "1140",
+      "title": "Cash in Bank - Operating Account",
+      "cls": "Asset",
+      "section": "Cash and Cash Equivalents",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "1150",
+      "title": "Cash in Bank - Payroll Account",
+      "cls": "Asset",
+      "section": "Cash and Cash Equivalents",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "1160",
+      "title": "Cash in Bank - Restricted/Other Account",
+      "cls": "Asset",
+      "section": "Cash and Cash Equivalents",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "1210",
+      "title": "Accounts Receivable - Senior High School",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1220",
+      "title": "Accounts Receivable - Training",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1230",
+      "title": "Accounts Receivable - Assessment",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1240",
+      "title": "Accounts Receivable - JDVP",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1250",
+      "title": "Accounts Receivable - TESDA Scholarships",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1260",
+      "title": "Accounts Receivable - Other Programs/Projects",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1270",
+      "title": "Advances to Employees",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1280",
+      "title": "Other Receivables",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1290",
+      "title": "Allowance for Doubtful Accounts",
+      "cls": "Asset",
+      "section": "Receivables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1310",
+      "title": "Prepaid Rent",
+      "cls": "Asset",
+      "section": "Prepayments and Other Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1320",
+      "title": "Prepaid Insurance",
+      "cls": "Asset",
+      "section": "Prepayments and Other Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1330",
+      "title": "Prepaid Licenses/Subscriptions",
+      "cls": "Asset",
+      "section": "Prepayments and Other Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1340",
+      "title": "Advances to Suppliers",
+      "cls": "Asset",
+      "section": "Prepayments and Other Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1350",
+      "title": "Security/Utility Deposits - Current",
+      "cls": "Asset",
+      "section": "Prepayments and Other Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1390",
+      "title": "Other Prepaid Expenses",
+      "cls": "Asset",
+      "section": "Prepayments and Other Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1410",
+      "title": "Office Supplies Inventory",
+      "cls": "Asset",
+      "section": "Supplies and Inventories",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1420",
+      "title": "Training Supplies and Materials Inventory",
+      "cls": "Asset",
+      "section": "Supplies and Inventories",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1430",
+      "title": "Assessment Supplies and Materials Inventory",
+      "cls": "Asset",
+      "section": "Supplies and Inventories",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1440",
+      "title": "Instructional Materials Inventory",
+      "cls": "Asset",
+      "section": "Supplies and Inventories",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1490",
+      "title": "Other Supplies Inventory",
+      "cls": "Asset",
+      "section": "Supplies and Inventories",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1510",
+      "title": "Computer Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1520",
+      "title": "Office Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1530",
+      "title": "Training Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1540",
+      "title": "Assessment Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1550",
+      "title": "Solar PV Training Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1560",
+      "title": "Network/Cabling Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1570",
+      "title": "Furniture and Fixtures",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1580",
+      "title": "Leasehold Improvements",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1590",
+      "title": "Other Property and Equipment",
+      "cls": "Asset",
+      "section": "Property and Equipment",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1610",
+      "title": "Accumulated Depreciation - Computer Equipment",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1620",
+      "title": "Accumulated Depreciation - Office Equipment",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1630",
+      "title": "Accumulated Depreciation - Training Equipment",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1640",
+      "title": "Accumulated Depreciation - Assessment Equipment",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1650",
+      "title": "Accumulated Depreciation - Solar PV Equipment",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1660",
+      "title": "Accumulated Depreciation - Network/Cabling Equipment",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1670",
+      "title": "Accumulated Depreciation - Furniture & Fixtures",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1680",
+      "title": "Accumulated Depreciation - Leasehold Improvements",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1690",
+      "title": "Accumulated Depreciation - Other PPE",
+      "cls": "Asset",
+      "section": "Accumulated Depreciation",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1710",
+      "title": "Security Deposits",
+      "cls": "Asset",
+      "section": "Other Non-Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1720",
+      "title": "Utility Deposits",
+      "cls": "Asset",
+      "section": "Other Non-Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1730",
+      "title": "Long-Term Advances",
+      "cls": "Asset",
+      "section": "Other Non-Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "1790",
+      "title": "Other Non-Current Assets",
+      "cls": "Asset",
+      "section": "Other Non-Current Assets",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2110",
+      "title": "Accounts Payable - Suppliers",
+      "cls": "Liability",
+      "section": "Accounts Payable",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2120",
+      "title": "Accounts Payable - Training/Assessment",
+      "cls": "Liability",
+      "section": "Accounts Payable",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2130",
+      "title": "Accounts Payable - Other",
+      "cls": "Liability",
+      "section": "Accounts Payable",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2210",
+      "title": "Salaries and Wages Payable",
+      "cls": "Liability",
+      "section": "Accrued Expenses",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2220",
+      "title": "Utilities Payable",
+      "cls": "Liability",
+      "section": "Accrued Expenses",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2230",
+      "title": "Rent Payable",
+      "cls": "Liability",
+      "section": "Accrued Expenses",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2240",
+      "title": "Professional Fees Payable",
+      "cls": "Liability",
+      "section": "Accrued Expenses",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2250",
+      "title": "Other Accrued Expenses",
+      "cls": "Liability",
+      "section": "Accrued Expenses",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2310",
+      "title": "Withholding Tax Payable",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2320",
+      "title": "SSS Contributions Payable",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2330",
+      "title": "PhilHealth Contributions Payable",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2340",
+      "title": "Pag-IBIG Contributions Payable",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2350",
+      "title": "Other Taxes and Government Payables",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2360",
+      "title": "Employee SSS Loan Payable",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2370",
+      "title": "Employee HDMF Loan Payable",
+      "cls": "Liability",
+      "section": "Government and Statutory Payables",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2410",
+      "title": "Unearned Tuition and School Fees",
+      "cls": "Liability",
+      "section": "Deferred Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2420",
+      "title": "Unearned Training Fees",
+      "cls": "Liability",
+      "section": "Deferred Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2430",
+      "title": "Unearned Assessment Fees",
+      "cls": "Liability",
+      "section": "Deferred Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2440",
+      "title": "Deferred Scholarship Revenue",
+      "cls": "Liability",
+      "section": "Deferred Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2450",
+      "title": "Deferred Grant/Project Revenue",
+      "cls": "Liability",
+      "section": "Deferred Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2510",
+      "title": "Loans Payable - Current",
+      "cls": "Liability",
+      "section": "Loans and Advances",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2520",
+      "title": "Advances from Officers/Stockholders",
+      "cls": "Liability",
+      "section": "Loans and Advances",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2530",
+      "title": "Due to Affiliates / Other Short-Term Advances",
+      "cls": "Liability",
+      "section": "Loans and Advances",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2610",
+      "title": "Loans Payable - Long Term",
+      "cls": "Liability",
+      "section": "Long-Term Liabilities",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "2690",
+      "title": "Other Non-Current Liabilities",
+      "cls": "Liability",
+      "section": "Long-Term Liabilities",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "3100",
+      "title": "Capital Stock",
+      "cls": "Equity",
+      "section": "Share Capital",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "3200",
+      "title": "Additional Paid-In Capital",
+      "cls": "Equity",
+      "section": "Additional Paid-In Capital",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "3300",
+      "title": "Retained Earnings",
+      "cls": "Equity",
+      "section": "Retained Earnings",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "3400",
+      "title": "Prior Period Adjustments",
+      "cls": "Equity",
+      "section": "Retained Earnings",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "3500",
+      "title": "Current Year Earnings - System Control",
+      "cls": "Equity",
+      "section": "Current Year Earnings",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4110",
+      "title": "Tuition Fees - SHS",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4120",
+      "title": "Miscellaneous School Fees - SHS",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4130",
+      "title": "Registration/Enrollment Fees - SHS",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4140",
+      "title": "Graduation Fees",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4150",
+      "title": "School ID / Lanyard Fees",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4160",
+      "title": "Uniform Sales / Recoveries - SHS",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4170",
+      "title": "Journal / Report Card / Document Fees",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4190",
+      "title": "Other SHS Revenue",
+      "cls": "Revenue",
+      "section": "Senior High School Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4210",
+      "title": "CSS NC II Training Revenue",
+      "cls": "Revenue",
+      "section": "Training Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4220",
+      "title": "PV Systems Installation NC II Training Revenue",
+      "cls": "Revenue",
+      "section": "Training Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4230",
+      "title": "Information Network Cabling Training Revenue",
+      "cls": "Revenue",
+      "section": "Training Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4240",
+      "title": "Bookkeeping Training Revenue",
+      "cls": "Revenue",
+      "section": "Training Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4250",
+      "title": "Other TESDA Training Revenue",
+      "cls": "Revenue",
+      "section": "Training Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4260",
+      "title": "Customized/Industry Training Revenue",
+      "cls": "Revenue",
+      "section": "Training Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4310",
+      "title": "CSS NC II Assessment Revenue",
+      "cls": "Revenue",
+      "section": "Assessment Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4320",
+      "title": "PV Systems Installation NC II Assessment Revenue",
+      "cls": "Revenue",
+      "section": "Assessment Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4330",
+      "title": "Bookkeeping NC II Assessment Revenue",
+      "cls": "Revenue",
+      "section": "Assessment Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4340",
+      "title": "Information Network Cabling Assessment Revenue",
+      "cls": "Revenue",
+      "section": "Assessment Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4390",
+      "title": "Other Assessment Revenue",
+      "cls": "Revenue",
+      "section": "Assessment Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4410",
+      "title": "TESDA Scholarship Revenue",
+      "cls": "Revenue",
+      "section": "Scholarship and Program Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4420",
+      "title": "JDVP Revenue",
+      "cls": "Revenue",
+      "section": "Scholarship and Program Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4430",
+      "title": "BJMP/PDL Program Revenue",
+      "cls": "Revenue",
+      "section": "Scholarship and Program Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4440",
+      "title": "DepEd Voucher Revenue",
+      "cls": "Revenue",
+      "section": "Scholarship and Program Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4450",
+      "title": "Other Scholarship / Government Program Revenue",
+      "cls": "Revenue",
+      "section": "Scholarship and Program Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4510",
+      "title": "Donor Grant Income",
+      "cls": "Revenue",
+      "section": "Grant and Project Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4520",
+      "title": "Partnership Project Income",
+      "cls": "Revenue",
+      "section": "Grant and Project Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4530",
+      "title": "CSR-Sponsored Training Income",
+      "cls": "Revenue",
+      "section": "Grant and Project Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4540",
+      "title": "International Project Income",
+      "cls": "Revenue",
+      "section": "Grant and Project Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4590",
+      "title": "Other Grant/Project Income",
+      "cls": "Revenue",
+      "section": "Grant and Project Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4610",
+      "title": "Certification / Document Fees",
+      "cls": "Revenue",
+      "section": "Other Operating Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4620",
+      "title": "Laboratory / Facility Fees",
+      "cls": "Revenue",
+      "section": "Other Operating Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4630",
+      "title": "Seminar / Workshop Income",
+      "cls": "Revenue",
+      "section": "Other Operating Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "4690",
+      "title": "Other Operating Income",
+      "cls": "Revenue",
+      "section": "Other Operating Revenue",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5110",
+      "title": "Trainers' Salaries / Honoraria",
+      "cls": "Direct Cost",
+      "section": "Training Personnel Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5120",
+      "title": "Training Support Personnel",
+      "cls": "Direct Cost",
+      "section": "Training Personnel Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5130",
+      "title": "BJMP Instructors' Fees",
+      "cls": "Direct Cost",
+      "section": "Training Personnel Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5140",
+      "title": "Substitute Instructors' Fees",
+      "cls": "Direct Cost",
+      "section": "Training Personnel Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5150",
+      "title": "Part-Time SHS Instructors' Fees",
+      "cls": "Direct Cost",
+      "section": "Training Personnel Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5160",
+      "title": "JDVP Trainers' Fees",
+      "cls": "Direct Cost",
+      "section": "Training Personnel Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5210",
+      "title": "Training Materials and Supplies",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5220",
+      "title": "Training Consumables",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5230",
+      "title": "Training Equipment Rental",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5240",
+      "title": "Trainee Allowances / OJT-Immersion Allowance",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5250",
+      "title": "Training Meals",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5260",
+      "title": "Training Transportation",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5270",
+      "title": "Training Venue Expense",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5280",
+      "title": "Training Uniforms",
+      "cls": "Direct Cost",
+      "section": "Training Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5310",
+      "title": "Competency Assessor Fees",
+      "cls": "Direct Cost",
+      "section": "Assessment Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5320",
+      "title": "Assessment Supplies and Materials",
+      "cls": "Direct Cost",
+      "section": "Assessment Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5330",
+      "title": "Assessment Facility Expense",
+      "cls": "Direct Cost",
+      "section": "Assessment Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5340",
+      "title": "Assessment Processing / Other Assessment Expense",
+      "cls": "Direct Cost",
+      "section": "Assessment Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5410",
+      "title": "Faculty Salaries - Direct Instruction",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5420",
+      "title": "Instructional Materials",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5430",
+      "title": "Laboratory Supplies",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5440",
+      "title": "Student Activity / Instructional Costs",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5450",
+      "title": "SHS Graduation Expenses",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5460",
+      "title": "SHS Intramurals Expenses",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5470",
+      "title": "SHS Uniform / ID Direct Costs",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5480",
+      "title": "SHS Enrollment / Conference Costs",
+      "cls": "Direct Cost",
+      "section": "SHS Direct Instructional Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5510",
+      "title": "TESDA Scholarship Direct Costs",
+      "cls": "Direct Cost",
+      "section": "Project / Scholarship Direct Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5520",
+      "title": "JDVP Direct Costs",
+      "cls": "Direct Cost",
+      "section": "Project / Scholarship Direct Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5530",
+      "title": "BJMP/PDL Program Costs",
+      "cls": "Direct Cost",
+      "section": "Project / Scholarship Direct Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5540",
+      "title": "Donor-Funded Project Costs",
+      "cls": "Direct Cost",
+      "section": "Project / Scholarship Direct Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5550",
+      "title": "NEA Platform / Partnership Program Costs",
+      "cls": "Direct Cost",
+      "section": "Project / Scholarship Direct Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "5590",
+      "title": "Other Direct Program Costs",
+      "cls": "Direct Cost",
+      "section": "Project / Scholarship Direct Costs",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6110",
+      "title": "Salaries and Wages - Administrative",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6120",
+      "title": "Support Workers / Casual Labor",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6130",
+      "title": "Overtime Pay",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6140",
+      "title": "Employee Incentives and Allowances",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6150",
+      "title": "13th Month Pay",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6160",
+      "title": "SSS Employer Contribution",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6170",
+      "title": "PhilHealth Employer Contribution",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6180",
+      "title": "Pag-IBIG Employer Contribution",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6190",
+      "title": "Staff Training / Welfare / Other Benefits",
+      "cls": "Operating Expense",
+      "section": "Personnel Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6210",
+      "title": "Rent Expense",
+      "cls": "Operating Expense",
+      "section": "Occupancy Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6220",
+      "title": "Electricity and Water Expense",
+      "cls": "Operating Expense",
+      "section": "Occupancy Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6230",
+      "title": "Internet / Communication Expense",
+      "cls": "Operating Expense",
+      "section": "Occupancy Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6240",
+      "title": "Telephone / Mobile Expense",
+      "cls": "Operating Expense",
+      "section": "Occupancy Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6250",
+      "title": "Janitorial / Cleaning Expense",
+      "cls": "Operating Expense",
+      "section": "Occupancy Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6260",
+      "title": "Security Expense",
+      "cls": "Operating Expense",
+      "section": "Occupancy Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6310",
+      "title": "Office Supplies Expense",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6320",
+      "title": "Printing and Photocopying",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6330",
+      "title": "Postage / Courier Expense",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6340",
+      "title": "Transportation and Travel",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6350",
+      "title": "Gasoline and Oil",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6360",
+      "title": "Meals and Meetings Expense",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6370",
+      "title": "Representation Expense",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6380",
+      "title": "Seminar / Training Representation Expense",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6390",
+      "title": "Miscellaneous Administrative Expense",
+      "cls": "Operating Expense",
+      "section": "Office and Administrative Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6410",
+      "title": "Management / Professional Fees",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6420",
+      "title": "Legal / Notarial Fees",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6430",
+      "title": "Accounting / Audit / Bookkeeper Retainer",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6440",
+      "title": "TESDA Registration / Accreditation Fees",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6450",
+      "title": "DepEd Permit / Regulatory Fees",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6460",
+      "title": "SEC / BIR / Business Permit & License Fees",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6470",
+      "title": "Membership / Subscription Fees",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6480",
+      "title": "Software / Platform Subscriptions",
+      "cls": "Operating Expense",
+      "section": "Professional and Regulatory Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6510",
+      "title": "Computer Repairs & Maintenance",
+      "cls": "Operating Expense",
+      "section": "Repairs and Maintenance",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6520",
+      "title": "Training / Laboratory Equipment Repairs",
+      "cls": "Operating Expense",
+      "section": "Repairs and Maintenance",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6530",
+      "title": "Office Equipment / Printer Repairs & Rental",
+      "cls": "Operating Expense",
+      "section": "Repairs and Maintenance",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6540",
+      "title": "Building / Leasehold / Aircon Repairs",
+      "cls": "Operating Expense",
+      "section": "Repairs and Maintenance",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6550",
+      "title": "Vehicle Repairs & Maintenance",
+      "cls": "Operating Expense",
+      "section": "Repairs and Maintenance",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6590",
+      "title": "Other Repairs & Maintenance",
+      "cls": "Operating Expense",
+      "section": "Repairs and Maintenance",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6610",
+      "title": "Advertising / Marketing Expense",
+      "cls": "Operating Expense",
+      "section": "Marketing and Promotion",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6620",
+      "title": "Promotional Materials",
+      "cls": "Operating Expense",
+      "section": "Marketing and Promotion",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6630",
+      "title": "Career Guidance / School Promotion",
+      "cls": "Operating Expense",
+      "section": "Marketing and Promotion",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6640",
+      "title": "Social Media / Digital Marketing",
+      "cls": "Operating Expense",
+      "section": "Marketing and Promotion",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6650",
+      "title": "Events and Promotional Activities",
+      "cls": "Operating Expense",
+      "section": "Marketing and Promotion",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6710",
+      "title": "Depreciation - Computer Equipment",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6720",
+      "title": "Depreciation - Office Equipment",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6730",
+      "title": "Depreciation - Training Equipment",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6740",
+      "title": "Depreciation - Assessment Equipment",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6750",
+      "title": "Depreciation - Solar PV Equipment",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6760",
+      "title": "Depreciation - Network/Cabling Equipment",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6770",
+      "title": "Depreciation - Furniture & Fixtures",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6780",
+      "title": "Depreciation - Leasehold Improvements",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6790",
+      "title": "Depreciation - Other PPE",
+      "cls": "Operating Expense",
+      "section": "Depreciation Expense",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6810",
+      "title": "Insurance Expense",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6820",
+      "title": "Bank Charges",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6830",
+      "title": "Donations & Charitable Contributions",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6840",
+      "title": "Bereavement / Staff Welfare",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6850",
+      "title": "Vehicle Registration",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6860",
+      "title": "Student Activities - Non-Instructional",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6870",
+      "title": "Recruitment Expense",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6880",
+      "title": "Bad Debts Expense",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "6890",
+      "title": "Other Operating Expense",
+      "cls": "Operating Expense",
+      "section": "Other Operating Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7110",
+      "title": "Interest Income",
+      "cls": "Other Income",
+      "section": "Other Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7120",
+      "title": "Gain on Disposal of PPE",
+      "cls": "Other Income",
+      "section": "Other Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7130",
+      "title": "Maternity / Other Reimbursements",
+      "cls": "Other Income",
+      "section": "Other Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7140",
+      "title": "Canteen / Utility Recoveries",
+      "cls": "Other Income",
+      "section": "Other Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7190",
+      "title": "Miscellaneous Other Income",
+      "cls": "Other Income",
+      "section": "Other Income",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7210",
+      "title": "Interest Expense",
+      "cls": "Other Expense",
+      "section": "Other Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7220",
+      "title": "Loss on Disposal of PPE",
+      "cls": "Other Expense",
+      "section": "Other Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7230",
+      "title": "Penalties and Surcharges",
+      "cls": "Other Expense",
+      "section": "Other Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7240",
+      "title": "Refunds / Revenue Adjustments",
+      "cls": "Other Expense",
+      "section": "Other Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "7290",
+      "title": "Other Non-Operating Expense",
+      "cls": "Other Expense",
+      "section": "Other Expenses",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8110",
+      "title": "Payroll Clearing",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8120",
+      "title": "Cash Collection Clearing",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8130",
+      "title": "Undeposited Collections",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "Yes",
+      "active": "Yes"
+    },
+    {
+      "code": "8140",
+      "title": "Unidentified Receipts - Clearing",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Credit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8150",
+      "title": "Unidentified Disbursements - Clearing",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8160",
+      "title": "Interfund Clearing",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8170",
+      "title": "Suspense Account - Temporary",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    },
+    {
+      "code": "8180",
+      "title": "Opening Balance Clearing",
+      "cls": "Control",
+      "section": "Clearing / Control Accounts",
+      "normal": "Debit",
+      "cash": "No",
+      "active": "Yes"
+    }
+  ],
+  "programs": [
+    {
+      "code": "GEN",
+      "name": "General Operations",
+      "center": "GEN",
+      "type": "Shared/general"
+    },
+    {
+      "code": "SHS-GEN",
+      "name": "Senior High School - General",
+      "center": "SHS",
+      "type": "SHS"
+    },
+    {
+      "code": "CSS-TR",
+      "name": "Computer Systems Servicing NC II - Training",
+      "center": "TVI",
+      "type": "Training"
+    },
+    {
+      "code": "PV-TR",
+      "name": "PV Systems Installation NC II - Training",
+      "center": "TVI",
+      "type": "Training"
+    },
+    {
+      "code": "INC-TR",
+      "name": "Information Network Cabling - Training",
+      "center": "TVI",
+      "type": "Training"
+    },
+    {
+      "code": "BKN-TR",
+      "name": "Bookkeeping - Training",
+      "center": "TVI",
+      "type": "Training"
+    },
+    {
+      "code": "CSS-AS",
+      "name": "Computer Systems Servicing NC II - Assessment",
+      "center": "AC",
+      "type": "Assessment"
+    },
+    {
+      "code": "PV-AS",
+      "name": "PV Systems Installation NC II - Assessment",
+      "center": "AC",
+      "type": "Assessment"
+    },
+    {
+      "code": "INC-AS",
+      "name": "Information Network Cabling - Assessment",
+      "center": "AC",
+      "type": "Assessment"
+    },
+    {
+      "code": "BKN-AS",
+      "name": "Bookkeeping NC II - Assessment",
+      "center": "AC",
+      "type": "Assessment"
+    },
+    {
+      "code": "JDVP",
+      "name": "Joint Delivery Voucher Program",
+      "center": "SHS",
+      "type": "Government Program"
+    },
+    {
+      "code": "TESDA-SCH",
+      "name": "TESDA Scholarship Programs",
+      "center": "TVI",
+      "type": "Scholarship"
+    },
+    {
+      "code": "BJMP",
+      "name": "BJMP / PDL Programs",
+      "center": "TVI",
+      "type": "Government Program"
+    },
+    {
+      "code": "NEA",
+      "name": "New Energy Academy Partnership",
+      "center": "TVI",
+      "type": "Partnership"
+    },
+    {
+      "code": "DONOR",
+      "name": "Donor / Foundation-Funded Project",
+      "center": "GEN",
+      "type": "Grant/Project"
+    },
+    {
+      "code": "INTL",
+      "name": "International Partnership Project",
+      "center": "GEN",
+      "type": "Grant/Project"
+    },
+    {
+      "code": "COLL-GEN",
+      "name": "Future College - General",
+      "center": "COLL",
+      "type": "College"
+    }
+  ],
+  "centers": [
+    {
+      "code": "ADMIN",
+      "name": "Administration / Head Office",
+      "description": "General administration and support"
+    },
+    {
+      "code": "SHS",
+      "name": "Senior High School",
+      "description": "Academic and Tech-Pro SHS operations"
+    },
+    {
+      "code": "TVI",
+      "name": "Technical Vocational Institution",
+      "description": "TESDA training operations"
+    },
+    {
+      "code": "AC",
+      "name": "Assessment Center",
+      "description": "Competency assessment operations"
+    },
+    {
+      "code": "IT",
+      "name": "IT Department",
+      "description": "Systems, network and digital support"
+    },
+    {
+      "code": "COLL",
+      "name": "Future College Operations",
+      "description": "Reserved for CHED college operations"
+    },
+    {
+      "code": "GEN",
+      "name": "General / Shared",
+      "description": "Shared cost not directly assignable"
+    }
+  ]
+}
